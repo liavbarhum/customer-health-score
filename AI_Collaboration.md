@@ -18,4 +18,13 @@
 - Docker Compose provides reproducible environment
 
 ## Evidence
-- [TODO: Add screenshots of AI chat or short notes about AI-assisted steps]
+
+Throughout the development process, AI assistance was used iteratively to guide, debug, and improve the system.  
+Key documented interactions include:
+
+- **Agent design**: brainstorming and structuring the project into backend, frontend, database, and Dockerized deployment.  
+- **Program implementation**: writing the FastAPI backend, React frontend, PostgreSQL schema, and Docker Compose configuration.  
+- **Bug fixing**: resolving issues such as `ModuleNotFoundError: app`, Docker build context errors, port conflicts, and missing dependencies (`react`, `npm`).  
+- **Improvements**: gradually increasing test coverage (from ~53% to 82%), adding seed data, configuring `.gitignore`, and setting up CI-like testing with pytest + coverage.  
+- **Documentation**: generating `README.md`, `Architecture.md`, `AI_Collaboration.md`, and `Deployment_Guide.md` with clear steps, as well as guidance on what screenshots to provide.
+

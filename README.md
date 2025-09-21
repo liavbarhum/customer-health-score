@@ -84,9 +84,11 @@ The score is calculated as a weighted average (0–100) of five factors:
 ---
 
 ## Deliverables
-- **Repository:** [TODO – add your GitHub repo URL]  
-- **Screenshots:** include screenshots of:
-  - Docker Desktop with containers running  
-  - Test coverage results (`pytest`)  
-  - Dashboard view  
-  - Swagger `/api/customers`  
+- **Repository:** [https://github.com/liavbarhum/customer-health-score]  
+- **Screenshots:** ./screenshots/
+include screenshots of:
+![Docker Desktop](./screenshots/docker_desktop.png)
+![Coverage](./screenshots/pytest_coverage.png)
+![Dashboard](./screenshots/dashboard.png)
+![Swagger](./screenshots/swagger_customers.png)
+ 

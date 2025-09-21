@@ -17,7 +17,8 @@
 
 ## Evidence (Screenshots)
 Please include in a `/screenshots` folder:
-- [TODO] Docker Desktop with running containers
-- [TODO] Pytest coverage output (≥ 80%)
-- [TODO] Dashboard page with customers
-- [TODO] Swagger UI showing `/api/customers`
+![Docker Desktop](./screenshots/docker_desktop.png)
+![Coverage](./screenshots/pytest_coverage.png)
+![Dashboard](./screenshots/dashboard.png)
+![Swagger](./screenshots/swagger_customers.png)
+

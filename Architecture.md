@@ -38,7 +38,7 @@ PostgreSQL Database
 - **API:** http://localhost:8000  
 - **Swagger Docs:** http://localhost:8000/docs  
 - **Dashboard:** http://localhost:5173  
-- **DB host port:** [TODO: confirm mapped host port, e.g., 5435]
+- **DB host port:** 5435
 
 ## Data Seeding
 - `app/seed.py` creates ~60 customers, 90 days of events, and invoices.
